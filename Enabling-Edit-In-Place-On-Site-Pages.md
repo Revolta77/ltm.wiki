@@ -114,7 +114,7 @@ To allow this mode on your pages will require some support code in your views:
 @if(isInPlaceEditing(1))
         <meta name="csrf-token" content="{{ csrf_token() }}"/>
         <link href="//cdnjs.cloudflare.com/ajax/libs/x-editable/1.5.1/bootstrap3-editable/css/bootstrap-editable.css" rel="stylesheet"/>
-        <link href="/vendor/laravel-translation-manager/css/translations.css" rel="stylesheet">
+        <link href="/vendor/ltm/css/translations.css" rel="stylesheet">
     @endif
 ```
 
@@ -123,8 +123,8 @@ And at the bottom of the body with the rest of the scripts:
 ```html
 @if(isInPlaceEditing(1))
         <script src="https://cdnjs.cloudflare.com/ajax/libs/x-editable/1.5.1/bootstrap3-editable/js/bootstrap-editable.min.js"></script>
-        <script src="/vendor/laravel-translation-manager/js/inflection.js"></script>
-        <script src="/vendor/laravel-translation-manager/js/translations.js"></script>
+        <script src="/vendor/ltm/js/inflection.js"></script>
+        <script src="/vendor/ltm/js/translations.js"></script>
     @endif
 ```
 

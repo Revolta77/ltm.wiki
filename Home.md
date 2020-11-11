@@ -67,7 +67,7 @@ system with a ton of practical functionality.
   good start to investigate whether some cleanup is needed.
 * translation manager web-interface is now fully localized. Current version has English and
   Russian locales. Others can be easily added by adding package translation overrides in
-  `app/lang/vendor/laravel-translation-manager/{locale}/messages.php` files and generating a
+  `app/lang/vendor/ltm/{locale}/messages.php` files and generating a
   pull request so that they could be incorporated into the package.
 * import was optimized to work well, even when connecting to a remote database server.
 * exported language files are formatted to align `=>` for a given level of keys, making it

@@ -107,7 +107,7 @@
    $ php artisan vendor:publish --provider="Revolta77\TranslationManager\ManagerServiceProvider" --tag=config
    ```
 6. You need to publish the web assets used by the translation manager web interface. This will
-   add the assets to `public/vendor/laravel-translation-manager`
+   add the assets to `public/vendor/ltm`
 
    ```bash
    $ php artisan vendor:publish --provider="Revolta77\TranslationManager\ManagerServiceProvider" --tag=public --force
@@ -267,7 +267,7 @@
     $ php artisan vendor:publish --provider="Revolta77\TranslationManager\ManagerServiceProvider" --tag=views
     ```
     This will copy the views to your project under the
-    `resources/views/vendor/laravel-translation-manager` directory. See:
+    `resources/views/vendor/ltm` directory. See:
     [[Modifying the default Views|Configuration#modifying-the-default-views]]
 
 12. 
